@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Fall', 'Normal']
+
+roboflow:
+  workspace: fallguardianeyepaola
+  project: guardianeye-fgctl
+  version: 2
+  license: Public Domain
+  url: https://universe.roboflow.com/fallguardianeyepaola/guardianeye-fgctl/dataset/2
